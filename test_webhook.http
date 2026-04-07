@@ -1,0 +1,10 @@
+POST https://hook.eu1.make.com/k8wk2v2ik8xk8qma5dtuemomjyqm61wx
+Content-Type: application/json
+
+{
+  "id": "pi_123",
+  "amount": 5000,
+  "currency": "pln",
+  "receipt_email": "test@example.com",
+  "created": 1712480855
+}
